@@ -1,7 +1,6 @@
 [![MasterHead](https://www.charpeni.com/static/images/arrow-functions-in-class-properties-might-not-be-as-great-as-we-think/banner.gif)](https://Chairilashar99.io)
 
 <h1 align="center">Hi 👋, I'm Chairil Ashar</h1>
-<h3 align="center">I'm a Junior Programmer, from Indonesia</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=chairilashar99&label=Profile%20views&color=0e75b6&style=flat" alt="chairilashar99" /> </p>
 
